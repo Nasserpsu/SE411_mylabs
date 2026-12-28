@@ -3,3 +3,6 @@
 *.log
 target/
 .DS_Store
+
+.metadata/
+bin/
